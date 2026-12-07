@@ -1,6 +1,6 @@
 {% set name = "pysmi" %}
-{% set version = "1.6.3" %}
-{% set sha256 = "5d2eeb9e98bc149dee8f9256899d13789206769aab1637e33ac5f0dacaaf51fb" %}
+{% set version = "2.0.1" %}
+{% set sha256 = "4bed6a7fa128cf09feea28d9b42ef40c78df3cf9c1088bf5a22ea401afdf7a15" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   fn: {{ name }}-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
